@@ -1,3 +1,4 @@
+<img width="1344" height="756" alt="5a9db056-74bd-4d36-a11b-b9747de382dd" src="https://github.com/user-attachments/assets/39833638-162c-4a79-a48c-3530eec5332f" />
 
 # Infra as Code (AWS + Terraform)
 
